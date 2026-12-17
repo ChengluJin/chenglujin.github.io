@@ -15,7 +15,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a **Tenured Researcher** in the [Computer Security Group](https://www.cwi.nl/research/groups/computer-security) at [Centrum Wiskunde & Informatica (CWI Amsterdam)](https://cwi.nl) (the national research institute for mathematics and computer science in the Netherlands).
+I am a **Tenured Researcher** in the [Computer Security Group](https://www.cwi.nl/en/research/computer-security/) at [Centrum Wiskunde & Informatica (CWI Amsterdam)](https://cwi.nl) (the national research institute for mathematics and computer science in the Netherlands).
 
 <blockquote class="hero-quote">
   <strong>Bridging the gap between hardware primitives, system architecture, and formal proofs.</strong>
@@ -23,7 +23,7 @@ I am a **Tenured Researcher** in the [Computer Security Group](https://www.cwi.n
 
 My research focuses on the **vertical integration of security**. I utilize **mathematical tools** to establish rigorous boundaries for **system architectures**, while leveraging a deep understanding of **physical-layer leakage and hardware primitives** to challenge and reinforce these theoretical foundations. I am particularly interested in hardware security, cyber-physical system security, and applied cryptography. My doctoral dissertation is ["Cryptographic Solutions for Cyber-Physical System Security"](https://opencommons.uconn.edu/dissertations/2268/).
 
-Before joining CWI Amsterdam, I worked as a research assistant professor at [New York University](https://www.nyu.edu/), affiliated with the [Center for Urban Science and Progress](https://cusp.nyu.edu/) and the [Center for Cybersecurity](http://cyber.nyu.edu/). I obtained my Ph.D. degree at the University of Connecticut, under the supervision of [Prof. Marten van Dijk](https://scl.engr.uconn.edu/people/marten/info.php). Prior to that, I obtained my Master of Science degree (under the supervision of [Prof. Ramesh Karri](https://engineering.nyu.edu/faculty/ramesh-karri)) and Bachelor of Science degree from New York University and Xidian University, respectively. 
+Before joining CWI Amsterdam, I worked as a research assistant professor at [New York University](https://www.nyu.edu/), affiliated with the [Center for Urban Science and Progress](https://engineering.nyu.edu/research/centers/cusp) and the [Center for Cybersecurity](http://cyber.nyu.edu/). I obtained my Ph.D. degree at the University of Connecticut, under the supervision of [Prof. Marten van Dijk](https://www.cwi.nl/en/people/marten-van-dijk/). Prior to that, I obtained my Master of Science degree (under the supervision of [Prof. Ramesh Karri](https://engineering.nyu.edu/faculty/ramesh-karri)) and Bachelor of Science degree from New York University and Xidian University, respectively. 
 
 <div class="hiring-banner">
   <div class="hiring-banner__tag"><i class="fas fa-bullhorn" aria-hidden="true"></i> We're hiring!</div>
@@ -44,7 +44,7 @@ Before joining CWI Amsterdam, I worked as a research assistant professor at [New
 
 **Open position:** We are hiring a PhD student in formal methods and design automation for cryptography and hardware security. See the [vacancy at CWI](https://www.cwi.nl/en/jobs/vacancies/1348025/) (apply by 31 December 2026).
 
-**For Ph.D. students abroad**, if you are interested in working with us for 3 months in CWI Amsterdam, please check out the [Ph.D. internship program](https://www.cwi.nl/jobs/internship) at CWI.
+**For Ph.D. students abroad**, if you are interested in working with us for 3 months in CWI Amsterdam, please check out the [Ph.D. internship program](https://www.cwi.nl/en/jobs/internships-for-phd-students-mfx/) at CWI.
 
 **For prospective Ph.D. students**, if you are interested in working with me in security research, please feel free to contact me via email. If you are a **master student enrolled in one of the universities in the Netherlands**, you are welcome to conduct your thesis research at CWI. Background or experience on one (or more) of the following topics will be a plus:
 
